@@ -1,13 +1,13 @@
 {
-  "version": "1.0.25",
-  "versionCode": 43,
-  "apkUrl": "https://github.com/Fardin7864/fileadex-mobile-releases/releases/download/v1.0.25-build43/fileadeX-1.0.25-build43-android.apk",
+  "version": "1.0.48",
+  "versionCode": 66,
+  "apkUrl": "https://github.com/Fardin7864/fileadex-mobile-releases/releases/download/v1.0.48-build66/fileadeX-1.0.48-build66-android.apk",
   "required": false,
   "notes": [
-    "AI assistant work can continue after disconnecting and reconnect when you reopen the app.",
-    "Improved live activity panels in fiX and AI Sales Manager.",
-    "Includes the latest CRM, scanning and workflow updates."
+    "Redesigned app with the new sales process, Map and route tools.",
+    "Mileage counts only while fileadeX is open on your route.",
+    "Your AI Sales Manager uses the name you chose, and voice input lets you check your words before sending."
   ],
-  "publishedAt": "2026-10-17",
-  "sha256": "c0120fbba69b59eceb79cb96aebbd8c538f06033391a701528f6faf6024fb436"
+  "publishedAt": "2026-12-08",
+  "sha256": "fbf85fb2449de5657ba103c1c3c0a44e44a8a98fd1cb482dc63b91c0f2ad7ad4"
 }
