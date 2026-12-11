@@ -1,13 +1,13 @@
 {
-  "version": "1.0.49",
-  "versionCode": 67,
-  "apkUrl": "https://github.com/Fardin7864/fileadex-mobile-releases/releases/download/v1.0.49-build67/fileadeX-1.0.49-build67-android.apk",
+  "version": "1.0.50",
+  "versionCode": 68,
+  "apkUrl": "https://github.com/Fardin7864/fileadex-mobile-releases/releases/download/v1.0.50-build68/fileadeX-1.0.50-build68-android.apk",
   "required": false,
   "notes": [
-    "Choose when a deposit is due: on signing, or within 3, 7 or 14 days.",
-    "Deals show when a deposit is due, and when it is overdue.",
-    "Voice input works on your phone, with a backup if it is not available."
+    "Clearer Terms screen: tap Terms of Service or Privacy Policy to read them.",
+    "Plan and billing shows exactly how your PRO is billed, and PRO Monthly can switch to yearly.",
+    "A bigger AI Sales Manager icon on Home."
   ],
   "publishedAt": "2026-12-12",
-  "sha256": "9481b71f2fa8d893490923f9e34373b8fda1881ed2687431d9ff359e7e3f572f"
+  "sha256": "a7e24ec54abb06914c80df6045d3035170235b67d445fc8afc0ccb7f7eb4e2d3"
 }
