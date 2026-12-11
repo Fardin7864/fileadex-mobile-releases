@@ -1,13 +1,13 @@
 {
-  "version": "1.0.48",
-  "versionCode": 66,
-  "apkUrl": "https://github.com/Fardin7864/fileadex-mobile-releases/releases/download/v1.0.48-build66/fileadeX-1.0.48-build66-android.apk",
+  "version": "1.0.49",
+  "versionCode": 67,
+  "apkUrl": "https://github.com/Fardin7864/fileadex-mobile-releases/releases/download/v1.0.49-build67/fileadeX-1.0.49-build67-android.apk",
   "required": false,
   "notes": [
-    "Redesigned app with the new sales process, Map and route tools.",
-    "Mileage counts only while fileadeX is open on your route.",
-    "Your AI Sales Manager uses the name you chose, and voice input lets you check your words before sending."
+    "Choose when a deposit is due: on signing, or within 3, 7 or 14 days.",
+    "Deals show when a deposit is due, and when it is overdue.",
+    "Voice input works on your phone, with a backup if it is not available."
   ],
-  "publishedAt": "2026-12-08",
-  "sha256": "fbf85fb2449de5657ba103c1c3c0a44e44a8a98fd1cb482dc63b91c0f2ad7ad4"
+  "publishedAt": "2026-12-12",
+  "sha256": "9481b71f2fa8d893490923f9e34373b8fda1881ed2687431d9ff359e7e3f572f"
 }
